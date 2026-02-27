@@ -1,0 +1,7 @@
+[TELEGRAM]
+api_id = 25715687
+api_hash = 99b16fdabbb9bfe11bda330e33a39100
+
+[QUOTEX]
+email = antonio-marcos295@hotmail.com
+senha = Binary@2025!

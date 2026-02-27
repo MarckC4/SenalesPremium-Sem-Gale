@@ -1,0 +1,5 @@
+sessao_robo.session
+fila.txt
+__pycache__/
+*.pyc
+.env
